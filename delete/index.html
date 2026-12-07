@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your data — Beltio</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         background: light-dark(#fff, #000); color: light-dark(#000, #fff); }
+  main { padding: 24px; max-width: 720px; margin: 0 auto; line-height: 1.6; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Delete your Beltio data</h1>
+  <p>App: <strong>Beltio</strong> (Android)<br>
+     Developer: <strong>Nikita Ilnitsky</strong><br>
+     Contact: <a href="mailto:support@beltio.app">support@beltio.app</a></p>
+
+  <h2>What there is to delete</h2>
+  <p>Beltio has no accounts of its own and no server. Everything you enter stays
+     on your phone. Signing in with Google is optional: it is only the key to
+     your own Google Drive, where the app can keep a backup in its own hidden
+     folder. The backup goes to your Google account, never to the developer.</p>
+
+  <h2>Delete everything</h2>
+  <ol>
+    <li><strong>Delete the Drive backup.</strong> In the app, open
+      Profile → Settings → Data &amp; account and tap
+      <strong>Delete Drive backup</strong>. It removes the backup file from the
+      app's hidden folder in your Google Drive. Data on the phone is not
+      touched. The button is there while you are signed in; if you are signed
+      out, sign in with the same Google account first.</li>
+    <li><strong>Delete the data on your phone.</strong> Open
+      Profile → Settings → Privacy (also Profile → Privacy) and tap
+      <strong>Delete all data</strong>. It erases everything the app has stored
+      on this phone, switches both optional reports off, signs you out of
+      Google, and starts the app over. There is no separate Sign out step.</li>
+    <li><strong>Remove Beltio's access to your Google account.</strong> Signing
+      out does not remove it. Open
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>,
+      choose Beltio, then <strong>Remove access</strong>.</li>
+    <li><strong>Delete what Beltio wrote to Health Connect.</strong> If you
+      chose to mirror water or strength records into Health Connect, they are
+      kept by Health Connect, not by Beltio. Open Health Connect, find Beltio
+      under its apps, and delete its data there.</li>
+  </ol>
+
+  <h2>Already uninstalled the app?</h2>
+  <p>Uninstalling erases everything Beltio stored on the phone. What sits
+     outside the phone stays, and you can still remove it:</p>
+  <ul>
+    <li>The Drive backup: on
+      <a href="https://drive.google.com">drive.google.com</a>, open
+      Settings → Manage apps, find Beltio, then Options →
+      <strong>Delete hidden app data</strong>.</li>
+    <li>Google access and Health Connect records: steps 3 and 4 above.</li>
+  </ul>
+
+  <h2>Never signed in?</h2>
+  <p>Then everything Beltio has is on your phone and nothing needs the internet.
+     Delete all data, or uninstalling the app, erases all of it.</p>
+
+  <h2>What is deleted, what stays, and for how long</h2>
+  <ul>
+    <li><strong>Everything Beltio stores on your phone:</strong> erased at once
+      by Delete all data or by uninstalling. Nothing is kept.</li>
+    <li><strong>The backup in your Google Drive:</strong> stays until you delete
+      it (step 1, or Drive's Manage apps).</li>
+    <li><strong>Backup files you exported:</strong> stay wherever you saved
+      them until you delete them. The app cannot reach them.</li>
+    <li><strong>Water or strength records in Health Connect:</strong> stay until
+      you delete them in Health Connect.</li>
+    <li><strong>Beltio's access to your Google account:</strong> stays until you
+      remove it (step 3).</li>
+    <li><strong>Optional usage statistics</strong> (Google Firebase Analytics,
+      only if you switched them on): kept by Google for up to 14 months; totals
+      with no ID attached may be kept longer.</li>
+    <li><strong>Optional crash reports</strong> (Google Firebase Crashlytics,
+      only if you switched them on): kept by Google for 90 days.</li>
+  </ul>
+  <p>Both reports are off until you switch them on, and Delete all data
+     switches them off. Reports already sent carry only a random install ID,
+     never your name or your Google account; reinstalling gives the app a new
+     one, which cuts the link to anything sent before. To ask for reports
+     already sent to be erased, write to
+     <a href="mailto:support@beltio.app">support@beltio.app</a>.</p>
+
+  <p>The full story is in the <a href="/privacy/">privacy policy</a>.</p>
+  <p><a href="/">Beltio</a></p>
+</main>
+</body>
+</html>
