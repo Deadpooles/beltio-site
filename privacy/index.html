@@ -46,7 +46,8 @@ and every one of those is your call.</p>
 <p>Everything you create (your quests, workouts, habit and dependency logs, XP and
 streaks, body metrics like weight and body-fat %, progress photos, mood check-ins, journal and
 exercise notes, focus and learning sessions, the lists in the tools, and your
-settings) lives <strong>only in the app's storage on your phone</strong>. None of it travels
+settings) lives <strong>only in the app's storage on your phone</strong>. The place a progress photo
+was taken and the camera's details are removed from each photo before it is saved. None of it travels
 to me. If you uninstall the app it's gone for good, so make a backup first if
 you'd like to keep it.</p>
 <h2>2. Health data from Health Connect</h2>
@@ -133,7 +134,8 @@ button for it.</p>
 <p>If you decide to sign in with Google and switch on backup, the app saves a single
 file (<code>be_better_backup.json</code>) into a hidden, app-only corner (<code>appDataFolder</code>)
 of <strong>your own Google Drive</strong>. If you choose to include your progress photos,
-each photo is saved next to it as a separate file, in the same hidden folder.</p>
+each photo is saved next to it as a separate file, in the same hidden folder, without the
+place it was taken.</p>
 <ul>
 <li>It only happens <strong>when you ask for it.</strong></li>
 <li>The file holds your app data: everything section 1 lists except the photos, plus your
@@ -243,7 +245,9 @@ starts at 13.</p>
 <li>Pull back any Health Connect or Google permission any time in your system
   settings.</li>
 <li><strong>Delete all data</strong>, on the app's Privacy screen, erases everything the app
-  has stored on this phone, signs you out of Google, and starts the app over.</li>
+  has stored on this phone, progress photos included, signs you out of Google, and starts
+  the app over. Photos in your Drive backup stay there until you press "Delete Drive
+  backup", which removes them too.</li>
 <li>A few things sit outside the app, so that button can't reach them: a backup
   in your Google Drive (it has its own "Delete Drive backup" button in Settings,
   under Data &amp; account), backup files you exported, and water or strength records you
@@ -444,6 +448,8 @@ switched on only with the consent of a parent or guardian.</p>
 </table></div>
 <p>The app requests no access to contacts, camera, microphone, photos, precise
 location, or the advertising ID.</p>
+<p>For progress photos, Beltio opens the phone's own camera and photo picker. It never gets
+access to your camera or your photo library, and asks for no permission for them.</p>
 <h2>I. Not medical advice</h2>
 <p>Beltio is not a medical product. It does not diagnose, treat or prevent any
 condition, and nothing in it is medical advice. The workouts, the numbers
@@ -470,7 +476,8 @@ cookies and runs no analytics.</p>
 <h2>K. Changelog</h2>
 <ul>
 <li><strong>December 22, 2026.</strong> Added progress photos: they stay on your phone, and go to
-  your own Google Drive only if you include them in the backup.</li>
+  your own Google Drive only if you include them in the backup. The place they were taken
+  is removed, and Delete all data erases them from the phone.</li>
 <li><strong>December 17, 2026.</strong> Workouts from other apps, with your heart rate during them,
   now count in the muscle recovery map; the Cardio counts switch turns that off.</li>
 <li><strong>December 6, 2026.</strong> The Health Connect list is now the shorter one the app
