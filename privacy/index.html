@@ -29,7 +29,7 @@ goal is to help you be better.</p>
 wonderful day!</p>
 </blockquote>
 <p><strong>Effective date:</strong> June 20, 2026<br />
-<strong>Last updated:</strong> December 17, 2026</p>
+<strong>Last updated:</strong> December 22, 2026</p>
 <p>Beltio is an app for your body, your mind, and the everyday habits in between.
 It lives entirely on your phone, and there's no server somewhere with your name
 on it. I don't keep accounts, there are no ads, and I never sell or hand off
@@ -44,7 +44,7 @@ and every one of those is your call.</p>
 
 <h2>1. What stays on your phone</h2>
 <p>Everything you create (your quests, workouts, habit and dependency logs, XP and
-streaks, body metrics like weight and body-fat %, mood check-ins, journal and
+streaks, body metrics like weight and body-fat %, progress photos, mood check-ins, journal and
 exercise notes, focus and learning sessions, the lists in the tools, and your
 settings) lives <strong>only in the app's storage on your phone</strong>. None of it travels
 to me. If you uninstall the app it's gone for good, so make a backup first if
@@ -132,14 +132,20 @@ button for it.</p>
 <h2>4. Optional backup to your own Google Drive</h2>
 <p>If you decide to sign in with Google and switch on backup, the app saves a single
 file (<code>be_better_backup.json</code>) into a hidden, app-only corner (<code>appDataFolder</code>)
-of <strong>your own Google Drive</strong>.</p>
+of <strong>your own Google Drive</strong>. If you choose to include your progress photos,
+each photo is saved next to it as a separate file, in the same hidden folder.</p>
 <ul>
 <li>It only happens <strong>when you ask for it.</strong></li>
-<li>The file holds your app data: everything section 1 lists, plus your
+<li>The file holds your app data: everything section 1 lists except the photos, plus your
   screen-time totals and the place you set in section 5. It holds your Health
   Connect data too, but <strong>only if</strong> you tick "Include health data" in the
   export dialog. That box is <strong>off by default</strong>, and leaving it off keeps
   health data out of the file.</li>
+<li>Progress photos go up <strong>only if</strong> "Include photos" is on, and by default on
+  Wi-Fi only. The app asks you before the first time. If you delete a photo in the
+  app, your next backup with photos on removes its copy from Drive too. If you switch
+  photos off, the ones already in Drive stay there until you delete the Drive
+  backup.</li>
 <li>It goes to <strong>your</strong> Google account, <strong>never to me.</strong> I have no server, so I
   can't receive it or open it even by accident.</li>
 <li>Signing in with Google is just the <strong>key to your own Drive.</strong> I don't create a
@@ -149,7 +155,7 @@ of <strong>your own Google Drive</strong>.</p>
   phone.</li>
 <li>The app asks for one permission only: its <strong>own hidden folder.</strong> It can't see
   or touch any other file in your Drive.</li>
-<li>You can <strong>delete the backup</strong> from inside the app, or straight from your Google
+<li>You can <strong>delete the backup</strong>, photos included, from inside the app, or straight from your Google
   Drive, whenever you want. You can also remove the app's access completely at
   <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
 <li>It travels encrypted (HTTPS / TLS). Once it's sitting in your Drive, Google's
@@ -232,7 +238,8 @@ starts at 13.</p>
 <li>Your data is local, and it's yours.</li>
 <li>Back it up or export it whenever you like. The backup is a plain, documented
   JSON file you can open without the app. It is <strong>not encrypted</strong>, so anyone
-  who holds the file can read it. Keep it somewhere you trust.</li>
+  who holds the file can read it. Keep it somewhere you trust. Progress photos are
+  not in that file; you can export them from the Progress photos screen.</li>
 <li>Pull back any Health Connect or Google permission any time in your system
   settings.</li>
 <li><strong>Delete all data</strong>, on the app's Privacy screen, erases everything the app
@@ -285,6 +292,13 @@ developer, Nikita Ilnitsky, an individual. Contact: <strong>support@beltio.app</
 <td>To let you restore your data</td>
 <td>Your request</td>
 <td>Until you delete it</td>
+</tr>
+<tr>
+<td>Progress photos (optional, only if you include them in the Drive backup)</td>
+<td>Your own Google Drive</td>
+<td>To let you restore your photos</td>
+<td>Your request</td>
+<td>Until you delete them</td>
 </tr>
 <tr>
 <td>Google account ID, email address, name, picture (optional sign-in)</td>
@@ -455,6 +469,8 @@ The page loads no fonts, scripts or trackers from anyone else, sets no
 cookies and runs no analytics.</p>
 <h2>K. Changelog</h2>
 <ul>
+<li><strong>December 22, 2026.</strong> Added progress photos: they stay on your phone, and go to
+  your own Google Drive only if you include them in the backup.</li>
 <li><strong>December 17, 2026.</strong> Workouts from other apps, with your heart rate during them,
   now count in the muscle recovery map; the Cardio counts switch turns that off.</li>
 <li><strong>December 6, 2026.</strong> The Health Connect list is now the shorter one the app
