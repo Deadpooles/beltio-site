@@ -29,7 +29,7 @@ goal is to help you be better.</p>
 wonderful day!</p>
 </blockquote>
 <p><strong>Effective date:</strong> June 20, 2026<br />
-<strong>Last updated:</strong> December 22, 2026</p>
+<strong>Last updated:</strong> December 24, 2026</p>
 <p>Beltio is an app for your body, your mind, and the everyday habits in between.
 It lives entirely on your phone, and there's no server somewhere with your name
 on it. I don't keep accounts, there are no ads, and I never sell or hand off
@@ -50,6 +50,7 @@ settings) lives <strong>only in the app's storage on your phone</strong>. The pl
 was taken and the camera's details are removed from each photo before it is saved. None of it travels
 to me. If you uninstall the app it's gone for good, so make a backup first if
 you'd like to keep it.</p>
+<p>To show the right setup hint, the app checks on your phone whether some fitness apps (such as Google Fit, Samsung Health, Garmin Connect or Strava) are installed. This check stays on your phone and is never sent anywhere.</p>
 <h2>2. Health data from Health Connect</h2>
 <p>If, and only if, you give permission, Beltio reads health and fitness data
 from <strong>Android Health Connect</strong> so it can tailor things to you: adapting your
@@ -131,14 +132,16 @@ button for it.</p>
   access, Usage access.</li>
 </ul>
 <h2>4. Optional backup to your own Google Drive</h2>
-<p>If you decide to sign in with Google and switch on backup, the app saves a single
-file (<code>be_better_backup.json</code>) into a hidden, app-only corner (<code>appDataFolder</code>)
-of <strong>your own Google Drive</strong>. If you choose to include your progress photos,
+<p>If you decide to sign in with Google and switch on backup, the app saves your backup
+in its hidden folder in your Drive and keeps one earlier copy beside it. That folder
+(<code>appDataFolder</code>) is an app-only corner of <strong>your own Google Drive</strong>. If you choose to include your progress photos,
 each photo is saved next to it as a separate file, in the same hidden folder, without the
 place it was taken.</p>
 <ul>
-<li>It only happens <strong>when you ask for it.</strong></li>
-<li>The file holds your app data: everything section 1 lists except the photos, plus your
+<li>It happens <strong>when you ask for it</strong>, or once a day by itself if you turn on
+  "Back up automatically".</li>
+<li>Each copy carries your phone's name.</li>
+<li>The backup holds your app data: everything section 1 lists except the photos, plus your
   screen-time totals and the place you set in section 5. It holds your Health
   Connect data too, but <strong>only if</strong> you tick "Include health data" in the
   export dialog. That box is <strong>off by default</strong>, and leaving it off keeps
@@ -248,6 +251,9 @@ starts at 13.</p>
   has stored on this phone, progress photos included, signs you out of Google, and starts
   the app over. Photos in your Drive backup stay there until you press "Delete Drive
   backup", which removes them too.</li>
+<li><strong>Erase sent reports</strong>, on the Privacy screen once a report has been on, asks
+  Google to erase the crash reports this phone sent, and opens a ready email for usage
+  statistics.</li>
 <li>A few things sit outside the app, so that button can't reach them: a backup
   in your Google Drive (it has its own "Delete Drive backup" button in Settings,
   under Data &amp; account), backup files you exported, and water or strength records you
@@ -383,10 +389,15 @@ restrict or object to its use, and withdraw consent at any time.</p>
   it.</li>
 <li>For the optional reports in the table above, withdraw consent by switching
   the report off in the app's Privacy settings. Collection stops at once. Data
-  already sent is kept by Google for the periods in the table. Clearing the
-  app's storage or reinstalling gives the install a new random ID, which cuts
-  the link to anything sent before. For an erasure request, write to the
-  contact address.</li>
+  already sent is kept by Google for the periods in the table unless you have it
+  erased: once a report has been on, the Privacy screen shows your Install ID and an
+  <strong>Erase sent reports</strong> button. For crash reports it asks Google to delete this
+  install's Firebase installation, and Google removes the data tied to it within 180
+  days. Usage statistics can be erased only by the developer: the button opens an
+  email to the contact address with the install's app instance ID, and I submit the
+  deletion request to Google Analytics. <strong>Delete all data</strong> also asks Google to
+  delete the installation. Clearing the app's storage or reinstalling gives the
+  install a new random ID, which cuts the link to anything sent before.</li>
 <li>You will not be treated differently for using any of these rights.</li>
 <li>You may lodge a complaint with the data protection authority where you live.</li>
 </ul>
@@ -475,6 +486,10 @@ The page loads no fonts, scripts or trackers from anyone else, sets no
 cookies and runs no analytics.</p>
 <h2>K. Changelog</h2>
 <ul>
+<li><strong>December 24, 2026.</strong> The Google Drive backup keeps one earlier copy, can run
+  once a day by itself if you turn on "Back up automatically", and each copy carries your
+  phone's name. Added the on-phone check for installed fitness apps, and the Erase sent
+  reports button for reports already sent.</li>
 <li><strong>December 22, 2026.</strong> Added progress photos: they stay on your phone, and go to
   your own Google Drive only if you include them in the backup. The place they were taken
   is removed, and Delete all data erases them from the phone.</li>
